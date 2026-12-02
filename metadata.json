@@ -1,0 +1,6 @@
+{
+  "name": "Polymarket Logical Arbitrage Bot",
+  "description": "Automated Polymarket logical-dependency arbitrage scanner, formal verification engine, and CLOB execution dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
